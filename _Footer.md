@@ -1,0 +1,1 @@
+Copyright (c) Vectoric Core Systems and its associates as well as individual contributors
